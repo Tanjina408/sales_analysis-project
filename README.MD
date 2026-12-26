@@ -30,3 +30,7 @@ This project focuses on analyzing product revenue data using Python. The objecti
 
 ## 6. Conclusion
 This project helped me gain practical experience in Python-based data analysis and visualization, particularly in understanding product revenue distribution.
+## Data Visualization
+
+### Product Revenue Distribution
+![Product Revenue Pie Chart](charts/product_revenue_pie.png)
