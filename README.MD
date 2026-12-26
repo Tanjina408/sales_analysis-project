@@ -33,4 +33,4 @@ This project helped me gain practical experience in Python-based data analysis a
 ## Data Visualization
 
 ### Product Revenue Distribution
-![Product Revenue Pie Chart](charts/product_revenue_pie.png)
+![Product Revenue Pie Chart](product_revenue_pie.png)
